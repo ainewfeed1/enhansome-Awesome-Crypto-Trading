@@ -169,6 +169,7 @@ Play with trading simulators where you can engage with the market and practice y
 * [Cryptopanic](https://cryptopanic.com/) - News aggregator.
 * [Cryptocontrol News HeatMap](https://cryptocontrol.io/en/heatmap) - News heatmap lets you view headlines in a different way - the bigger the title, the more important the article.
 * [Faws](https://faws.com/) - Another News aggregator.
+* [Mooncatcher Wire](https://www.mooncatcherwire.com/) - Free live crypto news wire that ranks stories by market impact.
 
 ## Market Screeners
 
